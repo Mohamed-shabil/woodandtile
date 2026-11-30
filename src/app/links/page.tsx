@@ -25,17 +25,6 @@ const buttons: {
     icon: ReactNode;
 }[] = [
     {
-        label: "Website",
-        href: "https://woodandtile.ae",
-        external: true,
-        icon: (
-            <svg {...iconProps}>
-                <circle cx="12" cy="12" r="10" />
-                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-            </svg>
-        ),
-    },
-    {
         label: "Please Call",
         href: "tel:+971509128444",
         icon: (
@@ -52,6 +41,17 @@ const buttons: {
             <svg {...iconProps}>
                 <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21" />
                 <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1" />
+            </svg>
+        ),
+    },
+    {
+        label: "Website",
+        href: "https://woodandtile.ae",
+        external: true,
+        icon: (
+            <svg {...iconProps}>
+                <circle cx="12" cy="12" r="10" />
+                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
             </svg>
         ),
     },
